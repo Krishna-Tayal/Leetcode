@@ -15,6 +15,7 @@
 | [0455-assign-cookies](https://github.com/Krishna-Tayal/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0724-find-pivot-index](https://github.com/Krishna-Tayal/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0860-lemonade-change](https://github.com/Krishna-Tayal/Leetcode/tree/main/0860-lemonade-change/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/Krishna-Tayal/Leetcode/tree/main/1218-longest-arithmetic-subsequence-of-given-difference/) | Medium |
 | [1345-jump-game-iv](https://github.com/Krishna-Tayal/Leetcode/tree/main/1345-jump-game-iv/) | Hard |
 | [1386-cinema-seat-allocation](https://github.com/Krishna-Tayal/Leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
@@ -50,6 +51,7 @@
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/Krishna-Tayal/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Krishna-Tayal/Leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/Krishna-Tayal/Leetcode/tree/main/1218-longest-arithmetic-subsequence-of-given-difference/) | Medium |
 | [1345-jump-game-iv](https://github.com/Krishna-Tayal/Leetcode/tree/main/1345-jump-game-iv/) | Hard |
 | [1386-cinema-seat-allocation](https://github.com/Krishna-Tayal/Leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
@@ -68,6 +70,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Krishna-Tayal/Leetcode/tree/main/0322-coin-change/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1345-jump-game-iv](https://github.com/Krishna-Tayal/Leetcode/tree/main/1345-jump-game-iv/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Krishna-Tayal/Leetcode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Two Pointers
@@ -91,6 +94,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/Krishna-Tayal/Leetcode/tree/main/0455-assign-cookies/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Krishna-Tayal/Leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/Krishna-Tayal/Leetcode/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Krishna-Tayal/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -111,6 +115,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Krishna-Tayal/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/Krishna-Tayal/Leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Krishna-Tayal/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Krishna-Tayal/Leetcode/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Krishna-Tayal/Leetcode/tree/main/2409-count-days-spent-together/) | Easy |
@@ -208,6 +213,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Krishna-Tayal/Leetcode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/Krishna-Tayal/Leetcode/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
 ## Linked List
@@ -244,6 +250,7 @@
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Krishna-Tayal/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Krishna-Tayal/Leetcode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
